@@ -1,0 +1,51 @@
+.gcard {
+    background: rgb(52, 145, 221);
+        width: 260px;
+    margin: 10px auto;
+    padding: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 15px 15px 15px 15px;
+     padding: 30px;
+}
+.Gcardd {
+    position: relative;
+    bottom: 10px;
+    font-size: x-large;
+        background: #6940eb;
+    width: 260px;
+    margin: 10px auto;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 11px 11px 0px 0px;
+    padding: 10px;
+}
+.Gcard-head {
+    color: white;
+}
+.Gbody-card {
+    background: rgb(224, 227, 228);
+text-align: center;
+    width: 280px;
+    margin: 10px auto;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 15px 15px 15px 15px;
+    padding-bottom: 60px;
+    border: 2px solid #6940eb;
+}
+/* .btn{
+    position: relative;
+    top: 40px;
+        padding: 10px 12px;
+    border: none;
+    background: #6940eb;
+    color: #fff;
+    font-size: 14px;
+    border-radius: 5px;
+} */
+.mon {
+    font-size: small;
+}
+
+.Gcard-head td {
+    font-size: 17px;
+}
+

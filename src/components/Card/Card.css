@@ -1,0 +1,51 @@
+.gcard {
+    background: rgb(52, 145, 221);
+        width: 260px;
+    margin: 10px auto;
+    padding: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 15px 15px 15px 15px;
+     padding: 30px;
+}
+.cardd {
+    position: relative;
+    bottom: 10px;
+    font-size: x-large;
+        background: #000000;
+    width: 260px;
+    margin: 10px auto;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 11px 11px 0px 0px;
+    padding: 10px;
+}
+.card-head {
+    color: white;
+}
+.body-card {
+    background: rgb(224, 227, 228);
+text-align: center;
+    width: 280px;
+    margin: 10px auto;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 15px 15px 15px 15px;
+    padding-bottom: 60px;
+    border: 2px solid rgb(211, 208, 208);
+}
+/* .btn{
+    position: relative;
+    top: 40px;
+        padding: 10px 12px;
+    border: none;
+    background: #007bff;
+    color: #fff;
+    font-size: 14px;
+    border-radius: 5px;
+} */
+.mon {
+    font-size: small;
+}
+
+.card-head td {
+    font-size: 17px;
+}
+
