@@ -1,0 +1,43 @@
+.pills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+.pill-btn {
+    padding: 10px 24px;
+    border-radius: 50px; 
+    border: 2px solid #1a2a3a;
+    background: transparent;
+    color: #1a2a3a;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.pill-btn:hover {
+    background-color: #00d4ff;
+    border-color: #00d4ff;
+    color: #1a2a3a;
+    transform: translateY(-2px);
+}
+
+.pill-btn.active {
+    background-color: #1a2a3a;
+    color: #ffffff;
+    border-color: #1a2a3a;
+}
+
+
+@media (max-width: 600px) {
+    .pills-container {
+        justify-content: flex-start;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 10px 20px;
+    }
+}

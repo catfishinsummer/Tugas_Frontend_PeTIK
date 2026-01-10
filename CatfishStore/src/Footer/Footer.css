@@ -1,0 +1,44 @@
+.footer-container {
+    background-color: #1a2a3a; 
+    color: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: 50px; 
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-content h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    opacity: 0.9;
+}
+
+.footer-note {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #a0c4ff;
+}
+
+.heart {
+    color: #ff4d4d; 
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+
+.footer-container:hover .heart {
+    transform: scale(1.3);
+}
+
+@media (max-width: 600px) {
+    .footer-container {
+        padding: 20px 10px;
+    }
+    .footer-content h3 {
+        font-size: 0.85rem;
+    }
+}
